@@ -1,0 +1,44 @@
+
+added 101 packages in 20s
+npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+
+> nobitex-scanner-android@7.9.24 build:web
+> node scripts/build-web.mjs
+
+Web assets for Android prepared in ./www
+
+> nobitex-scanner-android@7.9.24 android:prepare
+> node scripts/prepare-android.mjs
+
+
+> nobitex-scanner-android@7.9.24 build:web
+> node scripts/build-web.mjs
+
+Web assets for Android prepared in ./www
+✔ Adding native android project in android in 378.14ms
+✔ add in 381.25ms
+✔ Copying web assets from www to android/app/src/main/assets/public in 59.52ms
+✔ Creating capacitor.config.json in android/app/src/main/assets in 4.66ms
+✔ copy android in 130.39ms
+✔ Updating Android plugins in 5.43ms
+[info] Found 2 Capacitor plugins for android:
+       @capacitor/app@8.1.2
+       @capacitor/local-notifications@8.3.1
+✔ update android in 167.77ms
+✔ Syncing Gradle in 428.59μs
+[success] android platform added!
+Follow the Developer Workflow guide to get building:
+https://capacitorjs.com/docs/basics/workflow
+✔ Copying web assets from www to android/app/src/main/assets/public in 656.01ms
+✔ Creating capacitor.config.json in android/app/src/main/assets in 2.35ms
+✔ copy android in 694.73ms
+✔ Updating Android plugins in 3.36ms
+[info] Found 2 Capacitor plugins for android:
+       @capacitor/app@8.1.2
+       @capacitor/local-notifications@8.3.1
+✔ update android in 151.60ms
+[info] Sync finished in 0.955s
+Android project prepared. Use assembleRelease with NOBITEX_ANDROID_KEYSTORE_PATH, or assembleDebug only for temporary testing.
